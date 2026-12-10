@@ -3,6 +3,7 @@ __pycache__/
 .venv/
 venv/
 .vscode/
-.DS_Store01_deliverables/
+.DS_Store
+01_deliverables/
 sources/
 MGIS355_Project2.pdf
