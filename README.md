@@ -6,7 +6,7 @@ Ranks new inpatient admissions by their chance of running longer than usual for 
 
 | | |
 |---|---|
-| **App** | https://mgis355-p2-goodman-jnhd4affm2jxafjhgujbxc.streamlit.app/ |
+| **App** | https://extended-stay-risk-goodman.streamlit.app/ |
 | **Video** | https://youtu.be/pDz4XVrjmPM|
 | **Data** | NYS SPARCS De-Identified Hospital Inpatient Discharges, 2022 (train) and 2023 (test), Finger Lakes region — see `data.md` |
 
